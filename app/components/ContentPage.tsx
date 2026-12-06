@@ -1,8 +1,11 @@
+"use client";
+
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArrowRight, Check } from "lucide-react";
 import { SITE_URL } from "../seo-config";
 import { siteContent } from "@/data/site-content";
+import Image from "next/image";
 
 type Breadcrumb = {
   label: string;
@@ -62,7 +65,15 @@ export function ContentPage({
               href="/"
               className="flex shrink-0 items-center gap-3 font-manrope text-sm font-bold tracking-tight"
             >
-              <span className="h-4 w-4 rotate-45 rounded-sm bg-[#ef233c]" />
+              <span className="relative block h-5 w-5 shrink-0 overflow-hidden">
+                            <Image
+                              src="/images/thandululo-technologies-navbar-mark.png"
+                              alt=""
+                              fill
+                              sizes="20px"
+                              className="object-contain"
+                            />
+                          </span>
               <span className="hidden sm:inline">THANDULULO TECHNOLOGIES</span>
               <span className="sm:hidden">TT</span>
             </Link>

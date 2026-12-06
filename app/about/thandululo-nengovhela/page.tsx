@@ -1,5 +1,8 @@
+
+
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import {
   FOUNDER_ID,
   FOUNDER_PATH,
@@ -107,17 +110,44 @@ export default function ThandululoNengovhelaPage() {
         </header>
 
         <section className="grid gap-10 py-16 md:grid-cols-[1fr_2fr]">
-          <h2 className="font-manrope text-2xl font-semibold">Work and focus</h2>
+          <h2 className="font-manrope text-2xl font-semibold">His PORTFOLIO</h2>
+          <div className="space-y-6 text-base leading-8 text-white">
+            <div className="card card-side bg-base-100 shadow-sm">
+              <figure>
+                <Image
+                  src="/images/billy.png"
+                  alt="Portfolio image"
+                  width={32}
+                  height={32}
+                  className="h-60 w-45 "
+              
+                />
+              </figure>
+              <div className="card-body bg-black">
+                <h2 className="card-title">Thandululo Nengovhela</h2>
+                <p>Click the button to visit his online portfolio </p>
+                <div className="card-actions justify-end">
+                  <button style={{ backgroundColor: '#ef233c', borderColor: '#ef233c' }} className="btn ">Watch</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="grid gap-10 py-16 md:grid-cols-[1fr_2fr]">
+          <h2 className="font-manrope text-2xl font-semibold">
+            Work and focus
+          </h2>
           <div className="space-y-6 text-base leading-8 text-zinc-400">
             <p>
               His work combines product thinking, software development, and
-              user-focused design to turn useful ideas into maintainable
-              digital products.
+              user-focused design to turn useful ideas into maintainable digital
+              products.
             </p>
             <p>
               Through THANDULULO TECHNOLOGIES, he leads the development of
-              Gradiate, a student-focused platform designed to improve access
-              to academic opportunities, practical guidance, and important
+              Gradiate, a student-focused platform designed to improve access to
+              academic opportunities, practical guidance, and important
               information.
             </p>
             <p>
